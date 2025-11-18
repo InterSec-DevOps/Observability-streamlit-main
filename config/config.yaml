@@ -1,0 +1,10 @@
+---
+ActiveDirectory:
+  ldap_server: ldap.us.wal-mart.com
+  ldap_port: 3268
+  ldap_ad_admins: 
+    - 'mam004v'
+    - 'saket'
+    - 'kiran'
+    - 'roopsi'
+  ldap_search_domain: 'DC=homeoffice,DC=Wal-Mart,DC=com'
