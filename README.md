@@ -1,5 +1,5 @@
 # Observability-streamlit
-testing streamlit.io functionalities as fit test for Observability custom dashboard
+testing streamlit.io functionalities as fit test for Observability custom dashboard.
 
 
 ## How to run the streamlit App 
